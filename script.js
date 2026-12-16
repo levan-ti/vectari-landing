@@ -3,7 +3,7 @@
    Sem backend: os dados viajam dentro da própria mensagem do wa.me.
    ─────────────────────────────────────────────────────────────── */
 
-var WHATSAPP_NUMERO = "5583999188018";
+var WHATSAPP_NUMERO = "5583986530249";
 
 /* ╔═══════════════════════════════════════════════════════════╗
    ║  ÚNICO PONTO DE VALIDAÇÃO                                 ║
